@@ -1,2 +1,6 @@
 stroke1
 stroke2
+strokeC2
+stroke3
+stroke4
+
